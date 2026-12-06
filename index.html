@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, maximum-scale=1,
+                   user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#14122b">
+
+    <title>Deadline Dash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="bingkai">
+        <!-- Semua tampilan game digambar di dalam canvas ini. -->
+        <canvas id="layar" width="360" height="640"></canvas>
+
+        <!-- Tombol untuk menyalakan atau mematikan suara. -->
+        <button id="tombolSuara" aria-label="Suara">🔊</button>
+    </main>
+
+    <p class="petunjuk">
+        Geser kiri/kanan = pindah jalur · atas = lompat · bawah = merunduk
+        <br>
+        Di laptop: gunakan tombol panah atau A, W, S, D
+    </p>
+
+    <!-- Urutan script jangan diubah karena file saling menggunakan fungsi. -->
+    <script src="suara.js"></script>
+    <script src="gambar.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
